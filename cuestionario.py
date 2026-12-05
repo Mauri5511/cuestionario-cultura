@@ -21,9 +21,26 @@ def hacer_preguntas(preguntas):
 
 def obtener_preguntas():
     preguntas = []
-    # Integrante 1 (rama: rama-historia) agregará aquí sus 3 preguntas de Historia
-    # Integrante 2 (rama: rama-ciencia) agregará aquí sus 3 preguntas de Ciencia
-    # Integrante 3 (rama: rama-cine-deportes) agregará aquí sus 3 preguntas de Cine/Deportes
+    preguntas.extend([
+        {
+            "categoria": "Historia",
+            "pregunta": "¿En qué año cayó el Muro de Berlín?",
+            "opciones": {"A": "1987", "B": "1989", "C": "1991", "D": "1979"},
+            "correcta": "B",
+        },
+        {
+            "categoria": "Historia",
+            "pregunta": "¿Quién fue el primer presidente de México?",
+            "opciones": {"A": "Benito Juárez", "B": "Guadalupe Victoria", "C": "Miguel Hidalgo", "D": "Porfirio Díaz"},
+            "correcta": "B",
+        },
+        {
+            "categoria": "Historia",
+            "pregunta": "¿Qué civilización construyó Machu Picchu?",
+            "opciones": {"A": "Maya", "B": "Azteca", "C": "Inca", "D": "Olmeca"},
+            "correcta": "C",
+        },
+    ])
     return preguntas
 
 
