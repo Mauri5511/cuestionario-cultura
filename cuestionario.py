@@ -59,6 +59,25 @@ def obtener_preguntas():
             "opciones": {"A": "Nitrógeno", "B": "Dióxido de carbono", "C": "Helio", "D": "Oxígeno"},
             "correcta": "D",
         }, 
+        # aqui empiezan las preguntas de cine/deportes
+        {
+            "categoria": "Cine/Deportes",
+            "pregunta": "¿Qué película ganó el Óscar a Mejor Película en 1998 dirigida por James Cameron?",
+            "opciones": {"A": "Avatar", "B": "Titanic", "C": "Gladiador", "D": "El Padrino"},
+            "correcta": "B",
+        },
+        {
+            "categoria": "Cine/Deportes",
+            "pregunta": "¿Cada cuántos años se celebran los Juegos Olímpicos de Verano?",
+            "opciones": {"A": "2 años", "B": "3 años", "C": "4 años", "D": "5 años"},
+            "correcta": "C",
+        },
+        {
+            "categoria": "Cine/Deportes",
+            "pregunta": "¿Cuántos jugadores por equipo hay en la cancha durante un partido de fútbol?",
+            "opciones": {"A": "9", "B": "10", "C": "11", "D": "12"},
+            "correcta": "C",
+        },
     ])
     return preguntas
 
