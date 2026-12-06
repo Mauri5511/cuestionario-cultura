@@ -40,6 +40,25 @@ def obtener_preguntas():
             "opciones": {"A": "Maya", "B": "Azteca", "C": "Inca", "D": "Olmeca"},
             "correcta": "C",
         },
+       # AQUÍ EMPIEZAN LAS PREGUNTAS DE CIENCIA
+        {
+            "categoria": "Ciencia",
+            "pregunta": "¿Cuál es el símbolo químico del Oro?",
+            "opciones": {"A": "Ag", "B": "Fe", "C": "Au", "D": "Pb"},
+            "correcta": "C",
+        },
+        {
+            "categoria": "Ciencia",
+            "pregunta": "¿Cuál es el planeta más grande del sistema solar?",
+            "opciones": {"A": "Marte", "B": "Júpiter", "C": "Saturno", "D": "Neptuno"},
+            "correcta": "B",
+        },
+        {
+            "categoria": "Ciencia",
+            "pregunta": "¿Qué gas es esencial para la respiración humana?",
+            "opciones": {"A": "Nitrógeno", "B": "Dióxido de carbono", "C": "Helio", "D": "Oxígeno"},
+            "correcta": "D",
+        }, 
     ])
     return preguntas
 
