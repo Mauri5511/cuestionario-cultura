@@ -14,6 +14,8 @@ cuestionario-cultura-general/
 ```
 
 ## Integrantes del Equipo
-Mauricio Castro
-Roger Rocha
-Arturo Villanueva
+Mauricio Castro.
+
+Roger Rocha.
+
+Arturo Villanueva.
